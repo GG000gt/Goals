@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trailhead — Goal Tracker</title>
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAIGNIUk0AAHomAACAhAAA+gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAGwUExURRYcLBMaKxUbK09BMBkeLC0rLRUbLBUaK7mEOSQlLRcdLCEjLBkiMCI1OhwoMhceLZtxNiAiLBgeLhshMiAvOUR2YDJVTBsnMiIjLBcdLRkfLxogMCEnNxkhMRokMhYdLBQbKyMpOhgfMRcdLx0mPRsjOBwkOkNARjc4RBoiNhYcLSErRUdDSjw9Sx4nQBceMBohNSMsRzE2Sy00SyEqQxkgMhogNB0kOxceLyMtRyQvTFZMSEZDSRkgNB4mPx0lPBcdLhkfMiQtSCYwTCcwSycxSycwTCIrRB8nQB4lPSMsRiUvSyQuTEpFSVJKSCMuSiEqQhYcKx0lPRwjOhkgMyUvSjA1SzI3SyUvTBsiOB8mPx8nPxgeMCApQUxGSTM4SiUuSh8nPhgfMhsiNxsjNyYwSxwkOxkfMx4nPR0kOh0lOx0kPBohNh4mPh4mPSQuSWBSRzo8ShsjOSApQDQ4SiszSxwjOR0lOjY5SiUwTCIrRTU5SklFSRsiNjg6SikxSx8nQSQuSioyS2NURzA2SyAoQigxS2VVRyApQiApQzY5S05ISR4mPCwvPEE7Ov///2kjfqwAAAABYktHRI/1AoP5AAAAB3RJTUUH6gcCDSMI24jq3wAAAfFJREFUOMuFkvlfEzEQxcOAgjfiLSpKUXS9ilLbrhLAKRjdKohUg62IRxS1LB6g4q0c3v7NZLJnVz46v2yS+c57L7vL2P+qDvwFAKwI1Dd459Cwiq2ON6DRm2ha4wNr1xEQysD6DRs30aZ5MwQW1G/Z4m8bt27bvoPWO3ftjnlD656A37uvjdF6f+uBeLjIoj21cugQ7Dj4LwDYoc7DR2IXT74EsI4eO34iOgTrJKtJYqW7Tp3uzgSHYJ3J5uIE5PL22XN2txUAPZz39sUMWf95LAwMXkj5U5AW4mJfzLH/koPFy1eGhs3UVegZEYJfi+4NoyUs2tdvyLw5AxgTN8uCV8J3lLnl4PhtW+LEnQoZ3s0KXfxekALuIyoCFE5kCHggykSIh36iyqSD0lhg6ZHup4yAlkh7t4LHqEvqkEV0HMZST7gHlHnVKFiTBAwoVZD6yXJZv69rqkpf053W8+rpM5v6yCpTYb8snhPwAnUENTMrZZGAl5GAECNpxl7lTQRdr8flHLJYW3CRZdYbLYBS68u375KAEL2j77tovvDho1SeRS3AP312CPgyvyA9o1qAi8USJZhTBSXpLksqASxOk4AmpBGY/bqQAL5R3zM3UWaWEhm+mwQ/fqJfElm1psZ+ua7b8fuPGxb9z39XXbRcBq7+pVv+tLoRAAAAAElFTkSuQmCC">
+<link rel="icon" type="image/png" sizes="16x16" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAIGNIUk0AAHomAACAhAAA+gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAADtUExURRYcLBUbLBUbK0c7LxQbKxgdLBwgLBcfLh0pMxYdLDo0LxYcLRcdLhkfLxokMSU6PRgeLhogMhgeMC4yQiouPxUcLBkfMxoiNjI2SS40SBkgNBYcKxgfMR4mPhohNSApQikyTDc6SyEpPxwjOR8nQB0lPBsiNicwSjE2Sy00SyUuSR4mPxYdLSEqQigxTCYwTCEpQhYdLhceMCUvSioySzQ4SicwSyUvSxsiNxwjOikxSzY6SiYwSyUvTBgfMi41SzM4Sh8nPx8mPyIqRDU5SiszSyEqRCIrRjE2SiwzShkfMhsjNycqNh0kNv///2T41UMAAAABYktHRE4ZYXHfAAAAB3RJTUUH6gcCDSMI24jq3wAAAMlJREFUGNMljAlTwjAUhLfrgdqqeB9IUUgRDDUekBRsPPGW//93fE2/yczO7nx5QASiegIpubQMrqyGjY21dWIjZiQt2ZRha7tBxM1KZ/B3dutkCDDe2z8Ifw+TcJNHxyenRItn7TQ4Sef8ohuL0FNZpbB/ORhepRBBaVE4yq8HQ3OD257SKrsj+/dmPLEOhVbCFKPczB5K69GuutKPIpT+6dlDvUh/Vdmb8fP3spShNj6c8TPrx3Pomk/nvqxz9hs/NWnx+7cohH+Gthw+J3RDGwAAAABJRU5ErkJggg==">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
+<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogIlRyYWlsaGVhZCBcdTIwMTQgR29hbCBUcmFja2VyIiwgInNob3J0X25hbWUiOiAiVHJhaWxoZWFkIiwgInN0YXJ0X3VybCI6ICIuIiwgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsICJiYWNrZ3JvdW5kX2NvbG9yIjogIiMxNjFjMmMiLCAidGhlbWVfY29sb3IiOiAiIzE2MWMyYyIsICJpY29ucyI6IFt7InNyYyI6ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQU1BQUFBREFDQUlBQUFEZHZ2dFFBQUFBSUdOSVVrMEFBSG9tQUFDQWhBQUErZ0FBQUlEb0FBQjFNQUFBNm1BQUFEcVlBQUFYY0p5NlVUd0FBQUFHWWt0SFJBRC9BUDhBLzZDOXA1TUFBQUFIZEVsTlJRZnFCd0lOSXdqYmlPcmZBQUFPVzBsRVFWUjQydTJkVzQ4Y1J4WEh6Nm1xN3VtWnZjenVldU00ZG1MSHVVY0tTRHlnQkpFckNrTGlRL0FFUWdTSXhBdWZBbDRnaVVLRUJJb1FTQ2drSW9FSVJZQmlFaUp4U1ZhNVNDRWtUb2l6RjYvWDl1N09mYWE3NnZEUU8rdnhiTS91ZUtxbkw3UG5KOHV5WjIvVnZmODVkVTc5NjFUajBSdnZBWVlaRlpIMkFKaDh3d0ppckdBQk1WYXdnQmdyV0VDTUZTd2d4Z29XRUdNRkM0aXhnZ1hFV01FQ1lxeGdBVEZXc0lBWUsxaEFqQlVxMEJUK0N4RUVBaUttUGFTRElTSnRkc2VjaXlGUExPcXJuM01CZ0FoV05zMUg2OW9ZeXZndmhJZ2NpZmZlcG1ZOHZGQXg3MzZtMHg3Um9RYlhucjBmQUlqZ1FvV2Uva3Z6aFg5M0RHVmFRMFJVTG9sZmZudm03dVB5VCs5MGZ2Q3JldG9qT3RRSVJBUkFJZkQ0dlBqbUk5N0pSVUdVOXFDR0FBRVFJYnN5UHpRb0FBakRqU0c0dml5T2xjWFpkWjN4MUxyUm9SKy8zSmd0aXJVdGsvWllEanVxOXovWUZWT1dRVVEvb0ZmZjl3bEFjQktkTnNyK1d5UVBJaXFaOWlBWUFNaXBnSmhCRUJHRU9XdzNMSTg3UHJPQUpnY2lFa0pPTFpUVkxEWXYxVHQxMy9qYUdJUGRjbU1jWW1JQlRSUlN1amZjZmNmSnJ5KzJxNjM2ZXJXeXNsMWJxOVRPVjl1VlZ0QUtqRFk3R29wdnhaZ0ZOR2tnZ0ZOeTNCbDM1bmo1MkJkTzZJNzI2NTNHeFhwMXJWSmQyYTZ1VnBxYmpVNnRiWHhENFlLZm5aaFlRSk1JaFg4SUVLUWo1WHpSbXk4ZHVlTTZFNWlnSGJTMm1vMk5XblcxVWxuZXFxMVhtNWNhMnRjamE0Z0ZOTGtnQUFBUklTQUFFWUJRd2xXdWRHVmhwbENZOVp3cGx3amEyeTN0ajI0SDdRaUlDQkNoN1VPelE3eXNNam1FMHhPQjMvUTcxWFo5dlZwWjNhNnVWbXJucSszdHB0L3dpUWpza211bEJBQUFBUmdEYjN6b243MmdCUXVvQ3hFUkdTSkFSQ0V5dmo3ZkJSRVFqVGFkV3FlMTJhaXVWU3JMVzdYejFjWkd2Vk52NjdiZVRYMGdqcnBNdmJUVUFRQkRkSGJkdkxUVXJqUkpjQWdDZ05EMmQ1eFRwMDY3cnJ1NWVYbHRiVFVYYTk3dDdlYlpWLzVUV2RsdWJOU2FtODJnNVpNMlJJQmlwLzZLOTUyZ2Z2aWJXdmQrQVNDd2Vub3BGb3VQUHZxMXVibjVwYVUzMTlaV0lQUHVMUXFzcmRjdXZYM1drRUhvdXMySVltelRpc0lyUzVacFgzMzJJQXBuc2JDcXlRK0lDQWw1aEZ5RjdVZXIxWHpsbFpjZHg5M2Uzc3ArK0VrRkZ0QkFFTkgzL1k4L1BodG1uYmxKb3BPRkJiUWZpTHhaNUFBT0ZoQjF3UzVwajVuSkVBY0lLTlROelRlZm5wNmVxZGZybjM3NnlZNjd5ekFBTUV3RUVrTGNlKytYVDUrK2RYbjUzUEx5T1dONEZ5bHpoYUVTdys2Q2JLNUtXU1lSRG81QXhwalhYei96MWx2L2FyV2FXbk1URm5NVkJ3Z0lFWWxvWmVVelRxS1pTQTZPUUN3YVpoOTRIV2dTNkthbnU1WUw3YjdJbStxWkF3ajMwaXUzQ0FDTzR3bXBYRzhHaUl6UmdkK2tNVGVxczRBbUFTRlZhZm9Jb0pCQ1N1V1dwbzhBUU9DM2E5dXRjZHZBN085TUVHbXNzN0NBR0N0WVFJd1ZMQ0RHQ2s2aWMwYVVvVVFEWENicXJlZDdpYkV1WXdIbGlkMkt2ZTlzTFNFVkFCS0FOdVIzZkVPQUFDaGtXTS8zZnFZaEhYVGlyTzFaUURsRENGV2FQb0xZbjNzUXdWelJsSXMrZ3E4Sk5xcWlIVGhoUGQ5TDRMZHFuVGhyZXhaUURxSCsvZGxFNEVoNjdLSFcvYmNGUkJBWWVPWTE3dy92dW5MOEZoUUxhRUtRQWs0dm12bVMwUWFVZ0p2bVRUS0xRbHlGVFJBVTlpRmhrdXVKTEtBSndSQmNibUFZZHZ3QXQ1c0o3YURnS1d4QzhEVStkY2I3NDdzdUl2Z2FQamd2a3puamdBVTBDWVRSNXROTDhwT0xFZ0FBUVNJZ1VnTE5rQ3lneVVHSXZvd2tpUkRFT1JCakJRdUlzWUlGeEZqQkFtS3NTQ2VKM3FkSGtUdEFkb2syM21Pd3NlSzA2Rk1RVUdnRlMrbkNIa2RRQjIwaTdyMEg2QnJ2VHFIVVYwd0pvUWFkQldib2l2VXVCcFR4S0dUQm0rMVRJUm50ZHhxaldmU3BsZkhLS1FsNTFVOG5JbVA4bllkWk1nQW9aSEZxWWEveHZwZFFOd3Nsc3pCRkFLQU5uSytJbHQrdkJ5S1MwaWxPTC9SOWVlQzMvRTVqdEVHbXVBNUVRN3h5NkJsNkxkQ1I5TjJIV3cvYzVoc0NiZkRwMTd3WDMrNTM0L2xaR2N4QXBJQ1RDMmJHSTIxQUNUcFJaamVldVZaMmNxQkUzWGlPUUJPQ05uQ3hodHFnSVFnMGJqVW14WTIvdGxPRktQcEx1QzQ3RUYvamsyZTgzNzlqRUNBdytPR0Y4UjBOZlJYakZkQnV4WTRvZWtXQmlCQlJYS0IwQ3NJNGZhOXliWDhnNGIxWjNwTG5ObmNlQlRwUmJyeHlpa0k2RVI4SUgvRnk1UzZnNDVUMmZBb1o3Uk54Ylg4d0F1SHFxRFB4YnZ4UVFZVnIrMHpEVlJoakJRdUlzWUlGeEZqQjYwQ1pJTko0ejhJd0RpeCtXVURwMHpYZXAvcCtXeWlrZlNFMXJFVmZMUGRKMXVoZ0dJdWVCWlFKVU1oaWFSNWpmU0JRdUVoeTNiUlpuRFlBRUJoYzJSTE56Z0NMZm1xK2IwU0IzeHpHb21jQlpRVUNpbjNkeHBIMCtDUE5MOTBTRUlEVzhPU1o0b3Z2REduUjA1QVdBZ3Rva3BFQ2pzK1pLWmMwZ1NyQXNWa1QrekdLWElWTlB0VHpkK3l3Z0NZWmJXQzlJbnlOZ2NabUJ5L1hNWFo3STg0cGJLeVA4MkdMZmdRNkdwOTR0Zmk3SlFNQWdZWlBMc25ZVHd5S1RVQTd4cnNxUk96aEhXSlg3MkJRT1Y2Zm1VcEViTkVmU0hodlZyZkY4cFlBQUJ4Y3h0c1FjeEt0bEJkcHZJOThLQjhpS3FlNDU3c1p0dWlIWk53V2ZjdzUwS0E1akVQRnBNSkpOR01GQzRpeGdnWEVXTUVyMFVreitGVDVqTEwvQWdvTEtGRkM0OTMxcHZkMHZNdHJxak9HOGRndEVWSjVwYmsrOVJnVCtPMTZiMDNOQWtvYUZOSXJ6ZzB3M2cvV1FmZ0x2WDdHSEowTk8zamdzOHV5MW82NXpBMHRlbG1hNnh1NzMybjQ3WHJ2U3l5ZzVLSEJ4dnRRS2xDU0hudW85ZUR0UGhGb2dtZGU4Mzc3WmlIZUplWkJGbjNFWU1aOXQ1allrUWpYenhwUGtTWlFBbzdPSk5RR0h3bFhZWXdWTEtEOG9Rbld0a1Vyd0U2QXRUWnUxSkpwWW81bXhDbHNyTWE3elRBT2cyY1NhSHpxalBmOGtvc0kyc0M1eXdrZFNoL0pLQUxxTWQ1bDM0ZUdPVTRyRGtLTHZrODlGUGl0aWJmb3c0dmJxSWtMMVoxYlBhWXlma2hHVDZLbDhtU3N4dnZ3RExMb2RkQTVKQmE5d0Q3QnBQYWVpVDlnVEhZQVlQcmdKSnF4Z2dYRVdNRUNZcXpnbGVneEVyM1lrWWtGRUt2TDZyMDBGdEM0NkJydk0vMGQ3M2h0eHJ2ZEdJQUFRcWNqbGszMVFpcXZ0TkQ3Sm1BQmpSRkVVU2pPQ2lHalBqajJsUnNpUUtUalpUbzJ1OVBXOC9GRks5KythOUdYZTE5a0FhVkZFa0hJa2ZENEk4MzdUZ2VoYi8vRXE5N3pTNlA3OXBIU1l3Rk5NbExBNHJSeEpCa0NUOERpVlB3V0ZGZGhrODlZWXgxSG9FbEdHMWplbEtjV0RBRm9BeGVxSXZiMEhZL2VlTS8rbnhFWjlSRFI5Y3FSWGxoYUVKbDJjOHNZSFRuYU5NWkRVanJUY3pjTVNLSVRHQUFBd0pFcHN6aXpjM3o5NnBab2RHSytHUWRFb0s3eDdxR1EwS3NrUkpHUThUNDhxSnpTSGpQMVVGajAwYmNEQVFBdTFzVkdiWXkrL1ZCVG1GU0Z0SXozNFVGRTVYaDdSbWgwME03RzVxVjBHTGR2UDJRVWlmNE5aRWM5VEZwa2JScGljZ1lMaUxHQ0JjUlkwZi9jNUxUSE15N0d2ZjErZ20vZC92UUthS2RpMzd0dXNYZnpmSDVBNVpUNk9rR0pLUENiTWRiMm9mRmVLTTVDdi9FdXhsUm5HSUxkYnNMRW5pMFh5UlVCaFFlYlMrVks2VWJlb3h6V1hEUzR0bS9GR3pJUWhldk5SSzhaWHYxY1BkdExJZ0NBbStiMWlia3JUN2ZjYnNhL3hEd2t3MW9aT1ZRUERIeFRKanpieEgzckhFbmZlYkQxd0cxQmVFYkh6MTczZnYzUG1IdmpoNGU5c1B3aEVCYW1TQXBDUWlWb29jUzk4Y3cxZ2p0eGpTREZsakFBNEFpVVI3U0JUeTZKbTQ4Z0FSaURxOXM1N0kxblVpUXcrUFRmdk9mZUtnQ0FNWEMrbXRBajRpTmhBZVdNTUNQZmFvck43ck84OHRvYno2VElKUGZHTTRjS0ZoQmpCUXVJc1lJRnhGaWhEcTJOREtOYTlKRjNqSUFtb090OUJKUmJtTzc5djhpeDhUNDBpTW90d2RVNkdOS2kzelhlRVdXdlloQkZVc2Y3MlVJRXRHdm1vNjJacjZMT2lzdWo4VDQ4aEloS1dWajBpSU9NOSt6ZnVyQmgvcFpGYzJMZUlFQW5nUGZQU3hzelAySWRLT08zd0pwQkZ2MjFURUNVNHk2RGdvTHZQOUw4NHFuQUVHcUNuL3pWZTI2cG9FWWRlRDZpTGhNalVrQzVTS0hVQzRybWltU1R2TEdBRGlPaG1ZOUlDTGFMMkd4bEhEcDhEUjl0eUtPelJBU0JocFV0cTkyTWVPck9oOU8rb2t4QVJyZGIyOGJvZzZzd3FXYktOd2laeS9kZW1MeVZpNlpjSkFUUUJCdFYwUTVHVDk1eWVSZVlrZWt6ODd0ejJlamZrQVYwR05sajVsdDhxN1N2aGNrM0xDREdDaFlRWXdVTGlMR0NrK2grRHZQMmhCRmdBWFZCNGJqOXgrQWlvbFF1SWxLZjhTNlNpOXpHWEdtREZ3SkVldnZuSTJFQmhldzhnN0gvWlVTM1VJcGNaVXZBZUEvRmZPdDErdlNpRHR2ZzMxdVZGMnVwdGNGSHdnSUtHU3lSQVVjakpHTzhLMG5mdXIvMTRPMStHSVIrL25mdkYyOTRhYlhCUjhKSmRLWVJDTE5lK0hRY1ZBTEtYdWJ5TTQ1QW1RZEJJQkJTcG1hdVhWaEFtVVliK09DOHZISE9oUC8rMzZYTWJUaG1OMzRnUklSQ3VHNHh5WnJyNmdFQUFFd1ZxRndrQURLRW0zVzBjYzdIQVVlZzdCSUtwZDdHV2dzQkFIRDNWSmNNd1FMS09wYmJMY1lOVjJHTUZTd2d4Z29XRUdNRkM0aXhncFBvSzdBUFB3SXNJSUN1N2VXNGhYNVRMT01sMEpnSlcraDMzMVpTUkhUUnM0QjJRU0ZWWGc1SVNBQWlFRWozSE5jbkZ3d0F0QU40NjV6YWJQVHZCV0FCOVpDdG5UYnBVM1RoZXcrM1BuOGlNQVNHOEVkL0xyNnc1S3FyM1JSK3d6RURrVWhUQlNJQVE2Z0VUUmNpY2tRV0VMTWZvWGtpQnU4RjRDbU1HVWc3d1BkV1pja2xBdWdFZU81eXhHWklGaEF6a0hhQVAzMjFPT1VTSUJnRFcwMFVMQ0JtU01MZHZQVTIxdG83cW9uY0M4QUNZZ2FDTzd0STlvT1RhTVlLRmhCakJRdUlzWUlGeEZqQkFtS3M0Q29zSFRMZThUNDhMS0NrQ1hkSDNIVk0zM1VzUUlUQTROSTVaWGxVYW9xd2dGSkFDdnJHZmEydjNPa2JBZ1I0OWgvZVUyZXkxZkUrUEp3RHBRQUNsRndpQW0wUUVTSmQ3cnpBQWtvTmdTQkVSanZlaDRlbnNCVFFCTyt1cU9ObEF3Q0c4TC9yT1oyK0FBRHc1QjBQcFQyR1RJQW8zRUl4c1IzUUJRVlRCVUlBUTFCcm82L1R2djVSVVoxMkplMHhaQVQwTzdYRWZsZ2Q0Tkx1RDA3N3ltMVFPdWlrUFlhc2tOc29rQ1lxVzRlRk1IbURxekRHQ2hZUVl3VUxpTEdDQmNSWXdRSmlyR0FCTVZiOEh5N0cyUGhWWFBCK0FBQUFBRWxGVGtTdVFtQ0MiLCAic2l6ZXMiOiAiMTkyeDE5MiIsICJ0eXBlIjogImltYWdlL3BuZyJ9LCB7InNyYyI6ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQWdBQUFBSUFDQUlBQUFCN0drT3RBQUFBSUdOSVVrMEFBSG9tQUFDQWhBQUErZ0FBQUlEb0FBQjFNQUFBNm1BQUFEcVlBQUFYY0p5NlVUd0FBQUFHWWt0SFJBRC9BUDhBLzZDOXA1TUFBQUFIZEVsTlJRZnFCd0lOSXdqYmlPcmZBQUFnZ2tsRVFWUjQydTNkMlpOazE1M1E4ZC92bkp0TFZWZFZ0MXF5MU5vc2U1QXNlYmRuYkhBRW00RmhBQThtTUJNRHZCSUJUL3d4dkVNd2p3NE1ZU1ljeHNDRUxRWVQ5b3l4UnlQaFJZdGwyVnBhM2ExZWE4bjFMdWZIUTFaM1YyVmxkMWRtTFpsNWY5OVBaQ2hhVlpWZHQ3S3p6dmZ1Ung5OTZsTUNBUEFuekhzQkFBRHpRUUFBd0NrQ0FBQk9FUUFBY0lvQUFJQlRCQUFBbkNJQUFPQVVBUUFBcHdnQUFEaEZBQURBS1FJQUFFNFJBQUJ3aWdBQWdGTUVBQUNjSWdBQTRCUUJBQUNuQ0FBQU9FVUFBTUFwQWdBQVRoRUFBSENLQUFDQVV3UUFBSndpQUFEZ0ZBRUFBS2NJQUFBNFJRQUF3Q2tDQUFCT0VRQUFjSW9BQUlCVEJBQUFuQ0lBQU9BVUFRQUFwd2dBQURoRkFBREFLUUlBQUU0UkFBQndpZ0FBZ0ZNRUFBQ2NJZ0FBNEZSV1ZIYndveW9pSWtGRlZWUjEzZ3VKb3pLektzbll2N1NLeE1DL0wrQlg5dnpqOGVCSFU1S2lrczdBT2tNcktsTmhtRmhpWnRiTTlNbnpJZXo1TjFTUnZKU0xOMU15NHg4WDhDbjcrci9kR1B1UW1mU0dkdkZtOWNOZmx2Lzd0ZUt0cTFXVjVyMllPSUlxeWVQbndoLzltL1V6TGIyekVaQUZlZk5LOWEvKy9VNC9uL2Z5QVppVGJMVTVZZTF2dFNsblY3UG5MbVJmZWpiNzVrL3kvLzVLYmlKMmU5Y1FsazVRV1ducWFrdnRkZ0VhVWRwTlZ2MEIxN0t4L3grTjhxcmF6S1Rka004OWs4V2dKdktkbDNNUkV3YU1wYmJuSUlDTmttNnovMlVBbHQxNEFQWU84Rld5WnFhZmVqcDJoczFYTDVidjNraFZZbjh4QU5URS9VNERWZFVxV2J1aHp6OGUvOGJ6alVaMjZMOFZBTER3SG5BZGdLcW1KQnNyK3RlZXpScFIyV0d3ckZTeUlGbVVMTngrUkltUm96cUFhdzllcXplUmRrT2ZPaCtqY2lCNFdlV0Z2SDY1V20ycTNUNEtIS08rZmExS25OOEZPSGFvM1RwQlphWEJBZUJsRllOYzNrei8rai9zak1YYlRQSnkzZ3NIWUg0T3UxK2ZZNy9MUzFXVDJhQzQ1MmZudllBQTVvTUR1eTR3eWdNNGlKdkJBWUJUQkFBQW5DSUFBT0FVQVFBQXB3Z0FBRGhGQUFEQUtRSUFBRTV4SFFDQVdqRXpNUk1SUzJZbXFpcTYrMS9obXBqOUNBQ0ErakF6MWJCMjlwRVFzdFdubXMyek90Z2NETGI2ZzgzQmNHZGdWVEtoQjNjUkFBQzFvcXJyNXk1a2NlWENGemZPdnREc1h1bDJyM2Q2MTd2OW03MThaNWgzODZKZmxMMjg2QlZWVVptWXFvZzQ3UUVCQUZBM1ptYVdORWh6dmQxWWFaMzdyZk1pSWlhRHJYN25nMDd2YXFkN3JkUDlZR2V3TmFqeXNzcXJhbGhXZVpXcVpNbjIzak94OWowZ0FBQnF5dmI4d2NURVdodnQxbnI3NFdjZk5oT3JMTzhNZTFjN081ZTN0aTl0ZDY3c0REYjdxYWhTWlphU1ZXYko3dHcrZmFSK1BTQUFBQnpRTzN0NVJFUlZ4SUsxejYyME5scG5QM3JlcXBRcUszcDU5MnBuNTlKVzkycW5jMm03ZDZOWDVhWHNIbFcrL2ZmVWEwNFVBZ0RBbnp0bkI0VVlzdDB4dmJuV2JEKzBjdTRqNTFOUlZYbVpkL1BCelY3M2FtZm55bmJuU3FkM281UHlOSHJ1blFZcyt6WUJBUURnejlpNG5XUjBhbERXekxKV05tcURWVlkrVlJhOXZPam1lVGN2dXZsZ3M5KzcwZTNmNlBWdjlIbzNlMFV2WC9aelRBa0FBUGYyanRzMk9vWnNxcHExc3F6ZFdIMzR6R2hDeEtLWEQ3WUcrZlpndUQwWWJQWkhmeDVzOXZ1Yi9lSFdvQndVSmlLcXFxT2RURXZRQXdJQUFPUHVqdDI3UjRKTlJMSld0dmJZbWw1WUYxVXhLL3RGLzFhL2Q2UFR1OTdyMytnT3RnYWp6WVdpWHhhOXZCcVVLYVVGYndBQkFJQkRzOXZubUtyR1ZyYjIrUHI2RXh1akk4eDVOOSsrdExYOTN1Yk9wYTJ0ZHphNzF6b3lPbWF3d0FnQUFFeG50RjV2eVZLVlJtY1FXWm55Ymo3Y0d1VGRZVGtvVTVsay95bWtpK213QWJCbCtHRUE0Q1RjSFFCdDk4K3BUUG5Pc0hlMXMzMTVhK2ZTZHVmeTltQnJrTXBrVmJKa284ZThsL3JCRGhXQVpESXNsNkpuQUhBTVJnZUJkLzlIUlZVdHlXQ3oxL21nMDd1NjA3M2E2WDdRR1d6M3E3d2FQVkpScFNxTlhTV3c0QWNBNUpBQnlFdTd0bTJwWGxkQUFNQ3VPNE9iN283YUlZU3FxUEx0UWU5NnIzdXQwN3ZlN2QzczVwMjg2T1psdnlqNlJka3JxcktTTzZQODZEOWh5WWJJQndUQXpHTFE3dEIrZnJFc2wyR0xCZ0FlNk80S3Z0NjlYM1JWVk1PdDRXQ3pOOXdlRG03MUI1djk0ZlpndURNWWJnMEdXNE84TTdRcXlaNmJpV3JReFYvSHY3LzdCV0QwR2lXVGl6ZlQvM2s5TDBvMkFBQXNPUjJkcWE4aVVoVlYyU3Z5N2pEdjVIbG5PTndaOW0vMStqZDZnMXY5M3ZYdWNHZVF5clQzVWkrTllkbEgvREgzQzBBSW1wSzhkN1A2L212RksrOVdpWDFBQUphSWp2OGhGYWtjbGxWZVZzT3FIQlREclVIdmVyZHpkYWY3d1U3bmFpZmZIcGpKM3J0RHgwYWM5ODl3c2lZSHdNektKRVVwVjdiU2QxN0p2L0huZzVSazcwRVJvQWJ1YzI0YjcvVWFNQk1yVXptc1VwV3NUS2xJL1Z1OW5TdmIzU3M3blE4NjNTdmJ3NTNoM2h1OWFWaTJYZmhIbGczeS9iOERLbVl5eU8zU1pucjU3ZkovdlpyLy9HSTFLRVIycjIwR2FtSzBoelBHYk95TmJTWlZWUnJyTzh0T3BlemxXeGMzdDkvZDJybXkxYm5TNlY3ZHFRYmw3dDJlUjZkcDJyNlZnRHMzRFBWRC8vb1hQanYrTVpOa1ZsVFNIZHJPd0FhRkxjZGRMWUJwcEpUT25EbnoxYTkrYlhYMXpKMVJRRlc3M2M2M3YvM0gvWDZmdC93eU1yTVE0bU5QZmFMWlhPME9ML2NHTjFLUnFxSktlWlhLZEhDYnovbS9jdmJxKytYRVQ0eHVaeFJVZ3U4WENEVVdRdmpRaHg1ZFc5c3cyNzFrWHpWc2IyK0ZFTmdDV0hvcWc2MUI1OVoyQ0VIMnJOcnp6N3BYMW9pOEhQQ3JxbEpLMVo0dEFFdXBtdmRDNFhpb3FvYWdJY3g3UVJZWEx3MEFPRVVBQU1BcEFnRFhEdXdRWHZwck80SEQ0M2JROE10TWlxSW9panpkdnMxSkNLRW9DdTU3Q0NjSUFKeFMxWDYvOTgxdmZpUHNQMGlZVWhvTU9BY1VMaEFBT0tXcUthWHIxNjhkL0ZRSWRidmxDekFSQVlCZnFocGp6Vy8yQXR3SEI0RUJ3Q2tDQUFCT0VRQUFjSW9BQUlCVEJBQUFuQ0lBQU9BVUFRQUFwMDc4T29DVVVrcHA3SU1oYUFpY2Z3MEE4M1N5QVVncG5UMTc3cEZISHRsN2N4VlYzZHJhdkhIam1pcmJId0F3TnljYmdLcXFubjMydWQvN3ZhOVUxZDFKTnJJcys5R1AvdXg3My91ZldVWUFBR0J1R0lJQndDa0NBQUJPRVFBQWNJb0FBSUJUSjM0YXFHcklzbjNmSmN1eXNTazRBQUNuNzJRREVJSnVidDU2NDQzWHF1cnVwUUF4eG12WHJqTGhCZ0RNMThrR0lNYnNyYmZlZk91dE55ZDlpZ3ZCQUdDZVRtRVhFR3Y2QUxDSTJCY1BBRTRSQUFCd2lnQUFnRk1FQUFDY0lnQUE0QlFCQUFDbkNBQUFPRVVBQU1DcEU3OFFEQUJPZ3UyZGFQREFKMi8vMXlaK0dSZW9qaEFBQU12SHpFS0k3ZFZ6WXpQTG1waHFDQ0V6c1daNzdjejZodzVPUFZ2ay9YellvUUZDQUFBc0tkWFFiSytweGdNZlY5VWdaakZydDFaTVJNYythNWJ5NGM3WXgzMGlBQUNXbFptcDJ0aEhSTUtkWFVCbU5yYWlieVlteHVnL3drRmdBSENLQUFDQVV3UUFBSndpQUFEZ0ZBRUFBS2NJQUFBNFJRQUF3Q2tDQUFCT0VRQUFjSW9BQUlCVEJBQUFuQ0lBQU9BVUFRQUFwd2dBQURqRjdhQUJ6Tmw5NS9hNjk3UGtQcy9TQjkzd2ViYnZXYmVweEFnQWdIa2F6ZTBsMHc2c1ppRmtPbm1VdDJSSnJiclhHRCthTW16cTd5aGlxVEt6T2pXQUFBQ1lzL2FaaDVyTk0vZGRvNytIZTR6Ri9kNjIzbk1sMzVxdE00M202dFRmeTZ5N2M3VXNobk4rc1k0VkFRQXdaNnBCUTlRWkFpQWkrNmYzVWxVenV6UDJIMXhiTnpQVk1NTkt2RmtONXhFakFBQ1cybWhkWDZza2xkMzV5RDVCSlFaUkVkVzY3Y1EvSWdJQVlMbVo2WHJiWHJoUWZlTHhzclYvU0ZPUktzblZuZkIvMzg2dWQ3UktqUC83RUFBQXk2MHkrZmlGOHAvL1R2N0ZqNVR0eHI3OVNDcFNKbmwvTTJ5c3RyNzFTbk43VUx1ZE9FZkRkUUFBbGx0Szh0bW55aTgrVXdTMXZOUzlqMEdoVlpKSDErMzNQNVd2dFdZODliUEdDQUNBcGRkdVNMc3BCL2YrcTRxSVJyVno3UlFENC84NEFnQ2dEdlJJbjNhS0FBQ0FVd1FBQUp3aUFBRGdGQUVBVUJNVEQvS09Qc2doZ0lrSUFJQ2xWeVdwa3FpT0Y4Qk1WTTFFeXFTY0EzUVFBUUN3M0ZUbDZrNjR2QlhNVk1UMlBrWkpHQmI2N28xUVZGd0ZQSTRyZ1FFc3R4amt6MzdkT0x0aS8raVQrVVo3MzZkVXBhajBuUnZoR3krMXRnZmNCMkljQVFDdzNGVGs2clorOCtYbWQxOXJ4QU03TmN3a0wvVldYL09TSXdIakNBQ0E1YVlxWmRKYlhiM1J1ZGRYU05EZHU0RmlMd0lBWU9tcGlpcUhOS2ZHS3dZQVRoRUFBSENLQUFDQVV3UUFBSndpQUFEZ0ZBRUFBS2NJQUFBNFJRQUF3Q2tDQUFCT0VRQUFjSW9BQUlCVEJBQUFuQ0lBQU9BVUFRQUFwd2dBQURoRkFBREFLUUlBQUU0eEk5aVJtYzM0UkthblErM1l6TDhPeTJPR24zRmhaNk1uQUVjMit6K3RDWk5Vb3k3TVRGVm5HT21XcmhrTE81clBnQURNenN4VVE2TzFwanIxbnJSVTVVWGVxOUViQ1pDWXRWYk9QRFR0czh3c1prMlJKY2pBeXRwNVMybmFBRlJsM3UvZUhBVnkzai9CT0FKd1ZERmtHdUtVVDFLeE5POEZCNDZYaFJDenhzcHNRL2xpam85N3FXcVd0V1o0MmlKdjZCT0FvNXBwUDg2eWJmUUNoMkJpTTYvSUgyMzBOek90a2lTYi9PMkRTZ3lpY3pudVpyTy9KcWVBQUFCWWJtYmFidGhqRyttSnN5azdzRHMybWV3TTllM3JzVE9VdE9pYkdhZU5BQUJZYnNua293K25yMzErK09XUEZhdk5mYXZiS2xKVytwc2I0ZXMvYWYvZ1YxazNYK0RkTWZQQWRRQUFsbHVWNUs5K3BQanljOFZLUTVLcDdYa2treERzdytmVHYvakNZS085ZENjY25UZ0NBR0RwcmJkdFk4VkViR3dGMzBSRnBCSHRzWFdMZ2ZGL0hBRUFzUFJVSmFqWStQZ3ZLbUttS2hLRHNmZi9JQUlBb0NZbUR2R00rL2RCQUFEQUtRSUFBRTRSQUFBMU1mRWdMMGQrNzRNQUFGaDZacEpNVkNjTTlxcG1Jc2s0RkRBQkFRQ3c5TFlIdXRXLzV4QmZKYjNWMFNweFBIZ2NBUUN3M0dLUUgvMm04ZUxyelg2dU1kamVSeFpNUkM5dGh2LzZTbk43d0gwZ3huRXJDQURMTGFpOGZTUDhsNzlzL3ZqdHJKbU43d1ZLSmp0OWZmTmFIQlRjQjJJY0FRQ3czRlF0TC9WWFYrTWJIOFFKZDk1VVVaRVlKT2pvSUFFVnVJc0E3SnIxTGlGSE9zTmd0bS9LZGl5d242cEtGZzh6blBHN3N3OEJFQkV4c3hDaVREMnhsNm1FMmQ1UXFocGlOc1BiMFZKbE52V2NSQUJ3RUFIWUZSdnRSbVAxMU80V0dFS2oxVDQzd3hQejRVNVZEay96bFFGUVZ3UmdsNHJLS2U1ZFlSVWV3Tnh4R2lnQU9FVUFBTUFwQWdBQVRoRUFBSENLQUFDQVV3UUFBSndpQUFEZ0ZBRUFBS2NJQUFBNFJRQUF3Q2tDQUFCT0VRQUFjSW9BQUlCVEJBQUFuQ0lBQU9BVTh3RUEyT2YydEVqVFRZNWtaa2ViSUxYT3pFekVwcDl2U2s5NjRoQUNBT0F1TTFQVjFzcUdoamh0QWtKc3pIdnhGMUVJMmNxWjgxTS9UYVVZOXNwaWNLSU5JQUFBOWxOdHRUZEMxcGgramQ1Ry9aajNEN0JBekN6RXJMMTZidG9ucXFwVlZWbjBUM1FpZXdJQVlKeVp5VXp6WXkvWDZELzZFWk9KVE5yaHBhT0h5bEYrcHRzdnlFd3RQZmw5YWdRQWdFZG1vbXJOS0dzdGEyWVRWck9UU2IrUTdsREx0RnhkbXdJQkFPQlVEUExwSjZzLy9KM2hDNDlWaldpMnB3SXExczMxKzc5c2Z1dW56ZmR1MW5UNEp3QUFmREtSVmlaLzhQbmg1NTRxenpRbm5QaTAzcmJmL1hqZUsrUS8vcURORmdBQTFFcFFlK2JodE5heVpESjI5SHEwZytqUjlmVDBRNm5HWjdkeUlSZ0FwMVFrQzZZaUI4OWRVaFV6alVFYW9jYmpQd0VBNE5ob2RKKzRoMGRWcE80WHR4RUFBSENLQUFDQVV3UUFBSndpQUFEOHF1bnBuWWRGQUFBNFphTGJmUzJUM3IwRjZwMVBtWWhZWG1vL3IzTWp1QTRBZ0VjcWtwZnkzZGViSzgzOG93OVhXVFordms5ZXlzOHZ4NSs4azlYMUtqQWhBQURjS2lwNThZMUdQOWNQbjY4YSsrOStyU0xEVWw2L2tyMzhYcXp2K0U4QUFMaWtLc24wMm83KzhTdk5lMTNzRzRMRW85ME5kTUhWTFFEVHo3bXpsR2I3TVd0N1MwTmdKcXFpSWlIT2V6bm1wMVlCdUQwWnhRekQzTkprUTNkbmladmxaMlN5RGdCNzFTb0FJcUloTmx2ck00eVB5ekl5TnBwbk1sbWQ5bGxtVlQ3WW52ZXlBMWdzdFF1QXFHcWNiVFJmaGhWazB4Qm1XTVNVUkVTWGFFTUh3Q21vMjNVQVJ4bmhGbjcwbHlOY3RzTFFEMkJjM1FJQUFEZ2tBZ0FBVGhFQUFIQ0tBQUNBVXdRQUFKd2lBQURnRkFFQUFLY0lBQUE0UlFBQXdDa0NBQUJPRVFBQWNJb0FBSUJUQkFBQW5DSUFBT0JVM2VZREFIQ0htYzF5Si9EWm5vWGpaMllta3FaOGxzcWhiMjVQQUlCNk1yT1lOV05zVFAxTVZWWDJEY3hmekZyTjlwcE9PUXVJaVpYNXdDd2RwZ0VFQUtncmE3YlcycXZuWmx1ZFg0WUo4dXJNekZydDlWWjdmZG9ucGxUdGJGNnk2bERiRFFRQXFMSFo5K1RNWmZTM3d5MnZoekNkenV0UEFBQXNCRE5STlJVSmVvL0pUMDJTaVltd2NYSmNDQUNBaFdBaUs1bDg4b25xSDM4NmYzUTlCUjMvN0ZaZi8rVFY1bCs4azIwUFpwOGRHM3NSQUFBTElTVjVaQzM5NFc4UGYvdkQ1VnJMVk8vdUVWSVJFeG1XdXRhMlhpNC9mS3NSNHJ3WHR4WTQxZzlnSVpqSWV0cys5M1RaYmxpWkpDKzFUTHVQUEdtWkpBYjd6SlBsaDgrbnhFbXF4NFFBQUZnSUpxSXFyVXprd0Y1K0ZSRlJNMjFsMGdpSFBWYU1CeUlBQUJiQ2FNQWZEZTRUai9HcWlwaVljQURnMkJBQUFIQ0tBQUNBVXdRQUFKd2lBQUFXd3VqSTdtanYvOFREdkdZaXVudEtLSTRGQVFDd0VGUWtKZW5uSWlLcXRyY0JKaUppcWxhVVdpWVh0NEk0SFFRQXdFSlFsZTJCL3VTZFJuZW9NVWd6c3l6c1BwckJzaUFwNmF1WDQ4VmJJUkNBWThLVndBQVdRbFM1M2duLytTOWJ3MUtlT0p0aTNMZXZ4MFIyQnZyaTY0MVhyOFRJaXVzeElRQUFGa1ZleWF1WHdtdVhWL1JlTjRNYjNUTnUzc3RaR3dRQXdFSlFGVE0xZWZCQlhvNEJISmVGRFlCeHRmZHhNNW5wWmVYR3V6ZzF2TmRPMlNJR1lEUVZVYU81R3FhODQ1OHhXdDJEYW15MnBwNWFTRVNxTWkvTEFhOHFVRXVMR0lDUkdCc2hOam5sOStoR1FZMVphL3FuYWtyVnZCY2Z3RWxaM0tQcGR1Yy9PSm9qckwveitnTjF0cmdCQUFDY0tBSUFBRTRSQUFCd2lnQUFnRk1FQUFDY0lnQUE0QlFCQUFDbkNBQUFPRVVBQU1BcEFnQUFUaEVBQUhDS0FBQ0FVd1FBQUp3aUFBRGcxT0xPQndCZ1pNYnA4YmladDIrSGVkc1FBR0NoamViekNXSHFYMVVUVXcxMHdLRVFNcFZEelFKQ0FJQkZGMkpqN2V5RlEvNUs3OE5jbnY2b2hyV054dzc1eFFRQVdIUXFxaHBtbTlsdHRBRXg3NThBcDBkVkR4OStBZ0RVR2FQL2ZaaUppVlJKN3JXM1BBU0pVd3lueTRjQUFQRElURUt3Q3h2MnBZOFdUNTVMV2RoM3RFUkZCcVg4NGxMMjhudlp6cUMyR1NVQUFKeHFSdm43TCtTLy8rbmk2WWVxZU9DVStHRXByMXlzUXBBL2ZhTlIwL0dmNndBQXVHUWlqU2hmL2xqeCtObXFURElvZEZqZWZRd0tWWkhQUEZsOTZhUEZiR2ZoTGdVQ0FNQXBGVHZUc3FoeThGaUpxcGhvTzdNenpmb08vd1FBZ0dkMUh0MFBnUUFBZ0ZNRUFBQ2NJZ0FBNEJRQkFPRFg2TkR2eFBOOHpFUm11Zi9HTWlFQUFKd3kwYUpTRTFFZHYzV21tYWhhU2xLbU9pZUFBQUJ3S2lWNTYxcmM3cXVJQkRXVnU0K2dKaUxYTytIU1pwMEhTYTRFQnVDUmlneEwrY1pMTFZYNTFCTmxLelBiczc5SHhmcTUvdUN0eG90dk5FSjl0d0VJQUFDbktwTmZmaEQrM1l2dFZqWmhYMzh5NlJmU3plczcvQk1BQUQ2cGlwa1dsVnp2cUV5NklreEhEKzRHZWhTenpXWTM0eHg0T0JFei9tdlU5ZzZLcUl2Uk96UTZmcCtlYkFETUxNUXN4dVlNejFXdDg3R1haUkZpbGpWV3B4M0t6YXdxaDJhSkJnQ0w3TVMzQUVKb05KcHJzOTF5ZzhtTTVzdk1ZbXpPMXU5QktxeEs4LzRKQU56UDZheGx6N2cvaDlGL3ZtWisvZG1EQnl3RmRyTUFnRk1FQUFDY0lnQUE0QlFCQUFDbkNBQUFPRVVBQU1BcEFnQUFUaEVBQUhDS0FBQ0FVd1FBQUp3aUFBRGdGQUVBQUtjSUFBQTRSUUFBd0tuRHp3ZkFMWDR4dFJuZU5QVytCemkvUlZnb2h3ckFhR0tXR1g0eGViczdOdE03cHU1bWZFMTRJWEV5RHIwRm9OcHNyYXVFcVdkM1lXWkhsNXF0TlprNi81cFNVZVRkZVMvN0NWbzVjejVydEtkZE1TS2xPQ0dIRFlDS2hwRE5Oazh2TXp0Nm82cXFNOHcycWpicjVISExJbWJOMkdoTm4wYmdSSno0bk1EQytnc095MmFlUFhSWm1CbWovNzJabVNhVEtvbkpwUGVDU2hZa3FLZ2ErOFdPeFdrRUFBQWV5RXl6WU9mWDdOa1BWV2VhTnI3ZWFESXM5YTNyOFlOdExTcldLbzhIQVFDd0VKTEp4b3I5ZzQ4WFgvdmM4TkgxRk1QK2JRQ1RyYjUrNXhldGIvKzA4WnZyTVJLQTQ4QVJXZ0FMSVprOHNwYis2V2VIRDU4eEV5bVRWbnNlWmRJekxmbktKNGVmZnJJcTA3eVh0UzdZQWdDd0tCcFJ6cTFhQ0JOMjhZLzIrVHkwYW11dDJwOHJjSHJZQWdDd1FJS0szT05rQUJNSnlzSGY0MFFBQUN3Y1BmUUhjUlFFQUFDY0lnQUE0QlFCQUxCSVJzY0FKaDBFNE5EdnNTTUFBQmFGbWFRa0lxTnJmY2VwV09KSzZtTkZBQUFzaXFMU0Q3WkRtU1ljN2pVVE05M3NoVzdPbVVESGhnQUFXQWhSNVlPZDhJMlhXcGMzUXpJTmFycm5FZFE2US8wZnYyajg3UDJZTVc0ZEV5NEVBN0FRVktVN2xPKy9tYjE3TTZ3MkxleGZ6VGVSb3BLTHQrSzFqZ2EyQUk0SkFRQ3dFRlN0U25xcnE5ZDJ3c1Q5L0NvU2drVHVCbnA4Q0FDQUJhR3FvaXJOQisvaFlmUS9IdXhMQXdDbkNBQUFPRVVBQU1BcEFnQUFUaEVBQUhDS0FBQ0FVd1FBQUp3aUFBRGdGQUVBQUtjSUFBQTRSUUFBd0NrQ0FBQk9FUUFBY0lvQUFJQlRCQUFBbkNJQUFPQVVBUUFBcHdnQUFEaVZtZGxodnM3a1VGOEdITkVoMzVBSHFaN2VOSUV6THlTd1VMSm1hKzFRWDZqS1BKdzRhVUhqWWQrUSsyaFZEcXFxT0owR21GbldhRGZiYXpKMUJqVEd4aWtzSVhCSVdkWllPZnhYbTlscHJtZkJGVFBURUxNd3hSdnlOazJwbEtvNHRTV05XYU8xc2pIVFZySHhTNFRGa1UzMTFieHhjWEtPOE80eU9lVmRsQ2JUci80Zi9jZkVnakF6TlpHVTd2RjVsYUNpSXFxMjREdE9wZ3NBQURobnBqSFlhbFBPcmFRWVpDem9abEltdWRVTC9VSlNXdlRjRXdBQW1FSXllWGpWL3U3enhULzdYUDdRYWdwaHovYW5Ta3B5ZFNmOHA1ZGFQL3hWWTdNbkJBQUE2cU5LOGxjZXFmN2c4OE1MR3hiRGhEMkJUMmZwWDM1aGVIa3IvUGczV1hPeHo3UW5BQUF3QlJOWmE5bVQ1M2FQQU93OXFHOG1xcFpGZStaOFdtOHR3Y25DaTUwbkFGZzhxaEtEeU9oQXIrNzcrT2lEaldCaHNYZitqQkFBQUppZXpmekpCVUlBQU1BcEFnQUFUaEVBQUhDS0FBREExTzV6TWZnU25QMXpHd0VBZ09rTVM5MFpxS3FOM1JuV1RFWUhnRHRETGFwNUwrVWhFQUFBbUVJTTh1N044Q2V2TnJ0RGJVUnBONnlaN1Q3YURXdEU2UmZ5NHV2Tmk3ZENYUGp4bFF2QkFHQUtVZVhLZHZqV1Q1dVh0OEo2MjRMdXZST0VKSlBPVUY5Nko3dXlIZUxDWHdwQUFBQmdDcXFXbC9xcnEvR05LM0hpM240VmlVR0NjamRRQUtnYlZaVzRlekh3QTc1eTNvdjZBQXUvandvQWNESUlBQUE0UlFBQXdDa0NBQUJPRVFBQWNJb0FBSUJUQkFBQW5DSUFBT0FVQVFBQXB3Z0FBRGhGQUFEQUtRSUFBRTRSQUFCd2lnQUFnRk1FQUFDY0lnQUE0QlFCQUFDbkNBQUFPTVdVa0tnTk01dmxXVE44RzV2K1djQUNJZ0NvZ3hBYVdUYkxES3doWmlvNjdZQ2VOZHJ6L29tQlkwQUFzUFRNTEd1MFpZWkJXYlhaV2xXZFplWnVNNXZ0aWNEaUlBQlllck9QNEtJaU5zdUd3NnpmMUFtVHcrNWE0MVdjTHdJQTRKaXBpS3JGSUNGTXFLdUpwQ1JWRWhNeEVqQlhCQURBY1RJVFZYdm00ZlNWVHhXZmZhcHN4bjNiQWlveUtQWGw5N0wvOXJQbSs1czY2d1lZamdjQkFIRE1WT1VmZmlMLzNSZUtSOWRUT0RDK0o1TkgxbElTK2FNZnRFcE9wNW9yQWdEZ21LbklDeGVxeDlaVFpWS2xmWWRMUnRzSEZ6YlNaNTRvVlZ2elhsTHZ1QkFNd1BGclJBbEJEcDRxcFNwbUdsVmFySHd1QUFJQTRQaU5kdTFNUE1LcnluVjBpNElBQUlCVEJBQUFuQ0lBQU9BVUFRQncvRVk3L3lmZW5tK21lL2JoUkJBQUFNZXZYMmhaaWVyNExWcEhwNEVtazJFNTcwVUUxd0VBT0habTh0STcyZU1iNlptSHF5enVTNENLVkVuZTM0d3Z2NXV4S1RCM0JBREFNVE9SNzczUk1KSFBQbFcyRy9zMkFsUWxML1cxeS9GN3J6Y3FBakJ2K3N6elg1NzNNZ0J6WUdhcW9kbGVVV1ZINkVrNHpPak9iWURtakMwQUFDZEI3NytIaDd1QUxnSUNBT0JFTU1RdlBqWitBY0FwQWdBQVRoRUFBSENLQUFDQVV3UUFBSndpQUFEZ0ZBRUFBS2NJQUFBNFJRQUF3Q2tDQUFCT0VRQUFjSW9BQUlCVEJBQUFuQ0lBQU9BVUFRQUFwd2dBQURoRkFBREFLV1lFUXgyWXpUYS9PTE9Td3pVQ2dLVTNtdDVkWjVpQlVKVjV5ZUVaQVVBZFpJMW1pTHlaZ2Vud080T2FtR1VMQVBDTkFBREFRak1URTBscDhqRXJGVkdWb0tKcTArN1NKQUFBc0xqTXBCSHR3K2ZUMzM2dWVIUTloVEIrN2tJMzF4Ky9uZjMwL2F3N25Ib3ptQUFBd09KS0ptc3QreWVmeWYvZUM4VWpheW5vK0hiQUlOZW56NmZLOU05L25XVlRCb0RyQUFCZ2NabkpXc3YrMW5QRjJYWXFLaGtVbXBmN0hpSFlGNThwUC9sNG1kTFVmemtCQUlDRnBpcXJUVk1Wc3drN2VjeDBwV0VyalZtdWhTRUFBTERvVE1SR0Y2NGNvRHI3QlkwRUFBQ2NJZ0FBNEJRQkFBQ25DQUFBTExyUlhhc21IdWMxbS8yR1ZnUUFBQmFhbWVTbG1vanFoUHZlcWxxVnBFcXpWSUFBQU1EaVVwVmhxYTlmaWIxY1ZTUUdDN3J2WWFZWGI4VXIyeUZNbndDdUJBYUF4UlZVdHZyNjliOW9tY2h2UFZJMTR2aU9vTTVRdi90YTQ4ZHZaM0g2OVhsOTV2a3Z6L3NIQkk3RXpCck5kc3dhODE0UTRQaVppYXBsUVZhYmxvVUpkM3N6azBHaHcxS3F4TDJBQUtCR1JoY0FGNVZzOXZWZUYvdXE3dDRUZEZvRUFBQVcybWhrVnpuKytlczRDQXdBVGhFQUFIQ0tBQUNBVXdRQUFKd2lBQURnRkFFQUFLY0lBQUE0UlFBQXdDa0NBQUJPRVFBQWNJb0FBSUJUQkFBQW5DSUFBT0FVQVFBQXB3Z0FBRGhGQUFEQUtRSUFBRTRSQUFCd2lnQUFnRk1FQUFDY0lnQUE0RlEyN3dVQWNOTE1USk5KbGNSTTdNQ25WU1dxeENDcUpxTHpYbHFjSGdJQTFKeVp4bUFmT21NZnYxQ2RXN0VReGlNd3JQVFgxK003TjhLZ1VHWDg5NFFBQURWbkl1MkcvSjJQRlYvN2ZQN2hoNnA0WUw5dmQ2amZmN1B4elplYlAzcy9pd1RBRXdJQTFKeVpyRGJ0cTU4WlByRmh5U1JWNDJOOE03Ty8rVnh4ZVN2OHY0dFpuUGZTNGpSeEVCaW92NkJ5ZGtWaXVPY3UvbzJXcmJmTmJNcS9GMHVPQUFBdUJCVVJtVGpDbTZucTdoZkFGUUlBT0RKeGtOZDd0d0gxUmdBQXdDa0NBQUJPRVFEQURaV0poM2xISCtRUWdFTUVBSENoU2lJbXFoTk85VkcxWkpJNENPQVBBUURxcjB4eWFUTU1TeFVaM2U5aEh6UGQ3T2xtajh1QTNZbm5Idm5JdkpjQk9Lb1lzeEM0aG1reUZUR1R6WDU0OG13NnUySXhpTm0ra2I2WDY1KyswZnp1YTgyYjNVQURYT0ZLWUtEKzhsTCs0cDNzOGxaWWE5bkI4LzNMSk5kMzlGcUgwZDhkQWdEVW5Lb2swODVRWHIwYzczV3Rid2dTbGJ1QnVrTUFzUFJVVlZRWnVlNURWVlRrRUR2SmVBMTl5YW95bi9jeUFFZGtJcFlpNzJSZ090bHdzRFh2WlFBQXpFSEdtVjhBNEJQWEFRQ0FVd1FBQUp3aUFBRGdGQUVBQUtjSUFBQTRSUUFBd0NrQ0FBQk9FUUFBY0lvQUFJQlRCQUFBbkNJQUFPQVVBUUFBcHdnQUFEaEZBQURBS1FJQUFFNFJBQUJ3aWdBQWdGTUVBQUNjSWdBQTRCUUJBQUNuQ0FBQU9QWC9BY2VqVXd3NFlNaVhBQUFBQUVsRlRrU3VRbUNDIiwgInNpemVzIjogIjUxMng1MTIiLCAidHlwZSI6ICJpbWFnZS9wbmcifV19">
+<meta name="theme-color" content="#161c2c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Trailhead">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+<style>
+  :root{
+    --ink:#161c2c;
+    --surface:#1f2740;
+    --surface-2:#26304c;
+    --line:#333f60;
+    --text:#edeef2;
+    --muted:#8a90a6;
+    --amber:#e8a33d;
+    --amber-dim:#e8a33d33;
+    --green:#5fae7d;
+    --green-dim:#5fae7d26;
+    --red:#d97575;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--ink);
+    color:var(--text);
+    font-family:'Newsreader', serif;
+    min-height:100vh;
+  }
+  .mono{font-family:'IBM Plex Mono', monospace;}
+
+  /* Top nav */
+  .topbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:22px 32px;
+    border-bottom:1px solid var(--line);
+  }
+  .brand{
+    display:flex;
+    align-items:baseline;
+    gap:10px;
+  }
+  .brand-mark{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    letter-spacing:0.15em;
+    color:var(--amber);
+    border:1px solid var(--amber);
+    padding:3px 7px;
+    border-radius:3px;
+  }
+  .brand-name{
+    font-size:22px;
+    font-weight:600;
+    letter-spacing:0.01em;
+  }
+  nav{display:flex; gap:8px;}
+  nav button{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12.5px;
+    letter-spacing:0.04em;
+    background:transparent;
+    border:1px solid var(--line);
+    color:var(--muted);
+    padding:9px 16px;
+    border-radius:20px;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  nav button:hover{ color:var(--text); border-color:var(--muted); }
+  nav button.active{
+    background:var(--amber);
+    border-color:var(--amber);
+    color:#20180a;
+    font-weight:500;
+  }
+
+  main{ max-width:900px; margin:0 auto; padding:36px 32px 80px; }
+
+  .page{ display:none; }
+  .page.active{ display:block; }
+
+  .subnav{
+    display:flex;
+    gap:6px;
+    margin-bottom:26px;
+    border-bottom:1px solid var(--line);
+  }
+  .subnav button{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12.5px;
+    letter-spacing:.04em;
+    background:transparent;
+    border:none;
+    color:var(--muted);
+    padding:10px 4px;
+    margin-right:20px;
+    cursor:pointer;
+    position:relative;
+    top:1px;
+    border-bottom:2px solid transparent;
+    transition:color .15s ease, border-color .15s ease;
+  }
+  .subnav button:hover{ color:var(--text); }
+  .subnav button.active{
+    color:var(--amber);
+    border-bottom-color:var(--amber);
+  }
+  .subpage{ display:none; }
+  .subpage.active{ display:block; }
+
+  /* Dashboard header */
+  .dash-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    margin-bottom:28px;
+    flex-wrap:wrap;
+    gap:14px;
+  }
+  .dash-head h1{
+    font-size:32px;
+    font-weight:600;
+    margin:0 0 6px;
+  }
+  .dash-head p{ color:var(--muted); margin:0; font-size:15px; }
+  .stat{
+    text-align:right;
+  }
+  .stat .num{ font-family:'IBM Plex Mono', monospace; font-size:28px; color:var(--amber); }
+  .stat .label{ font-family:'IBM Plex Mono', monospace; font-size:11px; color:var(--muted); letter-spacing:.08em; text-transform:uppercase; }
+
+  /* Trail */
+  .trail{
+    position:relative;
+    padding-left:26px;
+  }
+  .trail::before{
+    content:"";
+    position:absolute;
+    left:9px; top:6px; bottom:6px;
+    width:2px;
+    background:linear-gradient(var(--line), var(--line));
+  }
+  .goal-card{
+    position:relative;
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:18px 20px;
+    margin-bottom:16px;
+    transition:border-color .15s ease, transform .15s ease;
+  }
+  .goal-card:hover{ border-color:#4a577f; }
+  .goal-card{ transition:opacity .25s ease, transform .25s ease, border-color .15s ease; }
+  .goal-card.vanish{ opacity:0; transform:translateX(10px) scale(.98); }
+  .goal-card::before{
+    content:"";
+    position:absolute;
+    left:-26px; top:22px;
+    width:11px; height:11px;
+    border-radius:50%;
+    background:var(--ink);
+    border:2px solid var(--amber);
+  }
+
+  .goal-row{ display:flex; align-items:flex-start; gap:14px; }
+  .checkbox{
+    flex-shrink:0;
+    width:24px; height:24px;
+    margin-top:2px;
+    border-radius:6px;
+    border:2px solid var(--muted);
+    cursor:pointer;
+    display:flex; align-items:center; justify-content:center;
+    background:transparent;
+    transition:all .15s ease;
+  }
+  .checkbox:hover{ border-color:var(--green); background:var(--green-dim); }
+  .checkbox svg{ width:14px; height:14px; opacity:0; }
+
+  .goal-info{ flex:1; min-width:0; }
+  .goal-title{
+    font-size:19px;
+    font-weight:600;
+    margin:0 0 4px;
+  }
+  .goal-meta{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    color:var(--muted);
+    display:flex; gap:14px; flex-wrap:wrap;
+  }
+  .goal-meta .tag{
+    padding:2px 8px;
+    border-radius:12px;
+    background:var(--surface-2);
+  }
+  .tag.overdue{ color:var(--red); background:#d9757520; }
+  .tag.today{ color:var(--amber); background:var(--amber-dim); }
+  .tag.done-tag{ color:var(--green); background:var(--green-dim); }
+
+  .goal-progress{ margin-top:12px; }
+  .goal-progress-label{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    color:var(--muted);
+    margin-bottom:6px;
+  }
+  .goal-progress-label .status-now{ color:var(--text); font-weight:600; }
+  .goal-progress-label .status-pct{ color:var(--amber); }
+  .goal-progress-label .status-pct.complete{ color:var(--green); }
+  .progress-track{
+    height:8px;
+    background:var(--surface-2);
+    border-radius:6px;
+    overflow:hidden;
+  }
+  .progress-fill{
+    height:100%;
+    background:var(--amber);
+    border-radius:6px;
+    transition:width .3s ease;
+  }
+  .progress-fill.complete{ background:var(--green); }
+  .status-edit-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:20px; height:20px;
+    border-radius:5px;
+    color:var(--muted);
+    cursor:pointer;
+    transition:color .15s ease, background .15s ease;
+  }
+  .status-edit-btn:hover{ color:var(--text); background:var(--surface-2); }
+  .status-edit-btn.confirm:hover{ color:var(--green); background:var(--green-dim); }
+  .status-edit-row{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    color:var(--muted);
+  }
+  .status-edit-target{ flex-shrink:0; }
+  .status-edit-input{
+    flex:1;
+    min-width:0;
+    background:var(--surface-2);
+    border:1px solid var(--amber);
+    border-radius:6px;
+    padding:6px 9px;
+    color:var(--text);
+    font-family:'IBM Plex Mono', monospace;
+    font-size:13px;
+  }
+  .status-edit-input:focus{ outline:none; }
+  .status-edit-actions{ display:flex; gap:4px; flex-shrink:0; }
+
+  .empty{
+    text-align:center;
+    padding:60px 20px;
+    color:var(--muted);
+  }
+  .empty p{ margin:4px 0; }
+  .empty .big{ font-size:40px; }
+
+  /* Rules panel (dashboard) */
+  .rules-panel{
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-left:3px solid var(--amber);
+    border-radius:8px;
+    padding:16px 20px;
+    margin-bottom:28px;
+  }
+  .rules-panel-head{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    color:var(--amber);
+    margin:0 0 10px;
+  }
+  .rules-panel ul{
+    margin:0;
+    padding:0;
+    list-style:none;
+  }
+  .rules-panel li{
+    font-size:15px;
+    padding:6px 0;
+    border-top:1px solid var(--line);
+    display:flex;
+    gap:8px;
+  }
+  .rules-panel li:first-child{ border-top:none; }
+  .rules-panel li::before{ content:"—"; color:var(--muted); flex-shrink:0; }
+  .rules-panel .empty{ padding:6px 0; font-size:13px; text-align:left; }
+
+  /* Rules section (manage) */
+  .rule-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:12px 16px;
+    margin-bottom:10px;
+    gap:12px;
+  }
+  .rule-item .ri-text{ font-size:15px; }
+  .rule-add-row{ display:flex; gap:10px; margin-bottom:18px; }
+  .rule-add-row input{
+    flex:1;
+    background:var(--surface-2);
+    border:1px solid var(--line);
+    border-radius:6px;
+    padding:10px 12px;
+    color:var(--text);
+    font-family:'Newsreader', serif;
+    font-size:15px;
+  }
+  .rule-add-row input:focus{ outline:none; border-color:var(--amber); }
+
+  /* Manage page */
+  .form-card{
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:24px;
+    margin-bottom:32px;
+  }
+  .form-card h2{ margin:0 0 4px; font-size:20px; }
+  .form-card .sub{ color:var(--muted); font-size:13px; margin:0 0 18px; font-family:'IBM Plex Mono', monospace;}
+  .field{ margin-bottom:16px; }
+  .field label{
+    display:block;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    color:var(--muted);
+    margin-bottom:7px;
+  }
+  .field input, .field textarea{
+    width:100%;
+    background:var(--surface-2);
+    border:1px solid var(--line);
+    border-radius:6px;
+    padding:10px 12px;
+    color:var(--text);
+    font-family:'Newsreader', serif;
+    font-size:15px;
+  }
+  .field input:focus, .field textarea:focus{
+    outline:none;
+    border-color:var(--amber);
+  }
+  .field-row{ display:flex; gap:14px; }
+  .field-row .field{ flex:1; }
+  .field select{
+    width:100%;
+    background:var(--surface-2);
+    border:1px solid var(--line);
+    border-radius:6px;
+    padding:10px 12px;
+    color:var(--text);
+    font-family:'Newsreader', serif;
+    font-size:15px;
+  }
+  .field select:focus{ outline:none; border-color:var(--amber); }
+  .check-row{
+    display:flex;
+    align-items:center;
+    gap:9px;
+    margin-bottom:16px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:13px;
+    color:var(--text);
+    cursor:pointer;
+    user-select:none;
+  }
+  .check-row input[type="checkbox"]{
+    width:16px; height:16px;
+    accent-color: var(--amber);
+    cursor:pointer;
+  }
+  #progress-fields{ display:none; }
+  .btn-row{ display:flex; gap:10px; }
+  .btn{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:13px;
+    padding:11px 20px;
+    border-radius:6px;
+    border:1px solid var(--line);
+    background:transparent;
+    color:var(--text);
+    cursor:pointer;
+  }
+  .btn-primary{
+    background:var(--amber);
+    border-color:var(--amber);
+    color:#20180a;
+    font-weight:500;
+  }
+  .btn:hover{ border-color:var(--muted); }
+  .btn-primary:hover{ filter:brightness(1.06); }
+
+  .list-title{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    color:var(--muted);
+    margin:0 0 12px;
+  }
+  .manage-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:14px 16px;
+    margin-bottom:10px;
+    gap:12px;
+  }
+  .manage-item .mi-title{ font-weight:600; font-size:16px; }
+  .manage-item .mi-date{ font-family:'IBM Plex Mono', monospace; font-size:12px; color:var(--muted); }
+  .manage-actions{ display:flex; gap:8px; flex-shrink:0; }
+  .icon-btn{
+    background:var(--surface-2);
+    border:1px solid var(--line);
+    border-radius:6px;
+    width:34px; height:34px;
+    display:flex; align-items:center; justify-content:center;
+    cursor:pointer;
+    color:var(--muted);
+  }
+  .icon-btn:hover{ color:var(--text); border-color:var(--muted); }
+  .icon-btn.danger:hover{ color:var(--red); border-color:var(--red); }
+
+  footer{
+    text-align:center;
+    color:var(--muted);
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    padding:20px;
+  }
+
+  @media (max-width:560px){
+    .topbar{ flex-direction:column; align-items:flex-start; gap:14px; }
+    main{ padding:24px 18px 60px; }
+    .field-row{ flex-direction:column; gap:16px; }
+  }
+
+  /* Sync */
+  .sync-badge{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11.5px;
+    letter-spacing:.04em;
+    color:var(--muted);
+    background:var(--surface);
+    border:1px solid var(--line);
+    padding:6px 12px;
+    border-radius:20px;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    gap:7px;
+    transition:all .15s ease;
+  }
+  .sync-badge:hover{ color:var(--text); border-color:var(--muted); }
+  .sync-dot{
+    width:7px; height:7px;
+    border-radius:50%;
+    background:var(--green);
+    flex-shrink:0;
+  }
+  .sync-dot.off{ background:var(--muted); }
+
+  .sync-modal-overlay{
+    display:none;
+    position:fixed;
+    inset:0;
+    background:rgba(10,13,22,0.72);
+    z-index:100;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+  }
+  .sync-modal-overlay.active{ display:flex; }
+  .sync-modal{
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-top:3px solid var(--amber);
+    border-radius:12px;
+    padding:28px 26px;
+    max-width:380px;
+    width:100%;
+  }
+  .sync-modal h2{ margin:0 0 6px; font-size:21px; }
+  .sync-modal p{ margin:0 0 18px; color:var(--muted); font-size:14px; line-height:1.5; }
+  .sync-modal input{
+    width:100%;
+    background:var(--surface-2);
+    border:1px solid var(--line);
+    border-radius:6px;
+    padding:11px 13px;
+    color:var(--text);
+    font-family:'IBM Plex Mono', monospace;
+    font-size:15px;
+    letter-spacing:.03em;
+    margin-bottom:10px;
+  }
+  .sync-modal input:focus{ outline:none; border-color:var(--amber); }
+  .sync-modal .err{
+    display:none;
+    color:var(--red);
+    font-size:13px;
+    margin:-4px 0 12px;
+  }
+  .sync-modal .btn-row{ margin-top:4px; }
+  .sync-modal .hint{
+    font-size:12px;
+    color:var(--muted);
+    margin-top:14px;
+    padding-top:14px;
+    border-top:1px solid var(--line);
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="brand">
+    <span class="brand-mark">GT</span>
+    <span class="brand-name">Trailhead</span>
+  </div>
+  <div style="display:flex; align-items:center; gap:14px;">
+    <div class="sync-badge" id="sync-badge" onclick="changeSyncCode()" title="เปลี่ยนรหัส sync">
+      <span class="sync-dot off" id="sync-dot"></span>
+      <span id="sync-badge-text">ยังไม่เชื่อมต่อ</span>
+    </div>
+    <nav>
+      <button id="nav-dash" class="active" onclick="showPage('dashboard')">Dashboard</button>
+      <button id="nav-manage" onclick="showPage('manage')">Manage</button>
+    </nav>
+  </div>
+</div>
+
+<div class="sync-modal-overlay" id="sync-modal">
+  <div class="sync-modal">
+    <h2>เชื่อมข้อมูล</h2>
+    <p>ใส่รหัส (อย่างน้อย 8 ตัวอักษร) เพื่อ sync ข้อมูลกับเครื่องอื่นที่ใส่รหัสเดียวกัน ใส่ครั้งเดียวแล้วเครื่องนี้จะจำไว้ให้</p>
+    <input type="password" id="sync-code-input" placeholder="เช่น mygoals2026" autocomplete="off">
+    <p class="err" id="sync-error"></p>
+    <div class="btn-row">
+      <button class="btn btn-primary" onclick="submitSyncCode()">เชื่อมต่อ</button>
+    </div>
+    <p class="hint" id="sync-hint" style="display:none;">ใส่รหัสเดิมเพื่อเชื่อมกลับเข้าข้อมูลเดิม หรือใส่รหัสใหม่เพื่อเริ่มชุดข้อมูลใหม่</p>
+  </div>
+</div>
+
+<main>
+
+  <!-- DASHBOARD -->
+  <section id="page-dashboard" class="page active">
+    <div class="dash-head">
+      <div>
+        <h1>Your goals</h1>
+        <p>Check them off as you reach them.</p>
+      </div>
+    </div>
+
+    <div class="subnav">
+      <button id="dashboard-sub-goal-btn" class="active" onclick="showSubPage('dashboard','goal')">Goals</button>
+      <button id="dashboard-sub-rule-btn" onclick="showSubPage('dashboard','rule')">Rules</button>
+    </div>
+
+    <div id="dashboard-sub-goal" class="subpage active">
+      <div class="trail" id="trail-container"></div>
+      <div class="empty" id="empty-dash" style="display:none;">
+        <div class="big">🚩</div>
+        <p><strong>No goals yet.</strong></p>
+        <p>Head to Manage to set your first one.</p>
+      </div>
+    </div>
+
+    <div id="dashboard-sub-rule" class="subpage">
+      <div class="rules-panel">
+        <p class="rules-panel-head">Rules</p>
+        <ul id="rules-list-dash"></ul>
+        <div class="empty" id="empty-rules-dash" style="display:none;">No rules set yet.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MANAGE -->
+  <section id="page-manage" class="page">
+    <div class="subnav">
+      <button id="manage-sub-goal-btn" class="active" onclick="showSubPage('manage','goal')">Goals</button>
+      <button id="manage-sub-rule-btn" onclick="showSubPage('manage','rule')">Rules</button>
+    </div>
+
+    <div id="manage-sub-goal" class="subpage active">
+      <div class="form-card">
+        <h2 id="form-heading">Add a goal</h2>
+        <p class="sub" id="form-sub">Give it a name and a target date.</p>
+        <div class="field">
+          <label for="input-title">Goal</label>
+          <input type="text" id="input-title" placeholder="e.g. Run a 10k">
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="input-date">Target date</label>
+            <input type="date" id="input-date">
+          </div>
+        </div>
+        <div class="field">
+          <label for="input-notes">Notes (optional)</label>
+          <textarea id="input-notes" rows="2" placeholder="Any details about this goal"></textarea>
+        </div>
+
+        <label class="check-row" for="input-track">
+          <input type="checkbox" id="input-track" onchange="toggleProgressFields()">
+          Track a status (e.g. TOEIC score, waist size)
+        </label>
+
+        <div id="progress-fields">
+          <div class="field-row">
+            <div class="field">
+              <label for="input-current">Current value</label>
+              <input type="number" step="any" id="input-current" placeholder="e.g. 250">
+            </div>
+            <div class="field">
+              <label for="input-target">Target value</label>
+              <input type="number" step="any" id="input-target" placeholder="e.g. 800">
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="input-unit">Unit (optional)</label>
+              <input type="text" id="input-unit" placeholder="e.g. score, cm, kg">
+            </div>
+            <div class="field">
+              <label for="input-direction">Direction</label>
+              <select id="input-direction">
+                <option value="up">Higher is better (reach or pass target)</option>
+                <option value="down">Lower is better (get down to target)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button class="btn btn-primary" id="save-btn" onclick="saveGoal()">Add goal</button>
+          <button class="btn" id="cancel-btn" onclick="resetForm()" style="display:none;">Cancel edit</button>
+        </div>
+      </div>
+
+      <p class="list-title">All goals</p>
+      <div id="manage-list"></div>
+      <div class="empty" id="empty-manage" style="display:none;">
+        <p>You haven't added any goals yet.</p>
+      </div>
+    </div>
+
+    <div id="manage-sub-rule" class="subpage">
+      <p class="list-title">Rules</p>
+      <div class="rule-add-row">
+        <input type="text" id="input-rule" placeholder="e.g. No phone in bed">
+        <button class="btn btn-primary" id="rule-save-btn" onclick="saveRule()">Add rule</button>
+      </div>
+      <div id="rules-list-manage"></div>
+      <div class="empty" id="empty-rules-manage" style="display:none;">
+        <p>No rules yet.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+<script>
+  // ---- Firebase setup ----
+  const firebaseConfig = {
+    apiKey: "AIzaSyCEkQ9lhQo6NWkmmgNMfqEucNaQFjRETCY",
+    authDomain: "goal-tracker-745e0.firebaseapp.com",
+    databaseURL: "https://goal-tracker-745e0-default-rtdb.asia-southeast1.firebasedatabase.app",
+    projectId: "goal-tracker-745e0",
+    storageBucket: "goal-tracker-745e0.firebasestorage.app",
+    messagingSenderId: "166674314830",
+    appId: "1:166674314830:web:a2aa87c07082ef0ccdf51f",
+    measurementId: "G-1EBYRNFRQS"
+  };
+  firebase.initializeApp(firebaseConfig);
+  const db = firebase.database();
+  let syncCode = null;
+  let dataRef = null;
+
+  // Data store, populated live from Firebase once connected
+  let goals = [];
+  let editingId = null;
+  let completedCount = 0;
+  let rules = [];
+  let editingRuleId = null;
+
+  function initSync(){
+    const saved = localStorage.getItem('syncCode');
+    if(saved){
+      connectSync(saved);
+    } else {
+      showSyncModal();
+    }
+  }
+
+  function showSyncModal(showHint){
+    document.getElementById('sync-code-input').value = '';
+    document.getElementById('sync-error').style.display = 'none';
+    document.getElementById('sync-hint').style.display = showHint ? 'block' : 'none';
+    document.getElementById('sync-modal').classList.add('active');
+    document.getElementById('sync-code-input').focus();
+  }
+
+  function hideSyncModal(){
+    document.getElementById('sync-modal').classList.remove('active');
+  }
+
+  function changeSyncCode(){
+    showSyncModal(true);
+  }
+
+  function submitSyncCode(){
+    const input = document.getElementById('sync-code-input');
+    const code = input.value.trim();
+    const err = document.getElementById('sync-error');
+    if(code.length < 8){
+      err.textContent = 'รหัสต้องมีอย่างน้อย 8 ตัวอักษร';
+      err.style.display = 'block';
+      return;
+    }
+    localStorage.setItem('syncCode', code);
+    hideSyncModal();
+    connectSync(code);
+  }
+
+  function connectSync(code){
+    if(dataRef) dataRef.off();
+    syncCode = code;
+    dataRef = db.ref('syncCodes/' + code);
+
+    document.getElementById('sync-dot').classList.remove('off');
+    document.getElementById('sync-badge-text').textContent = 'เชื่อมต่อแล้ว';
+
+    dataRef.on('value', (snapshot) => {
+      const data = snapshot.val() || {};
+      goals = data.goals ? Object.keys(data.goals).map(id => ({ id, ...data.goals[id] })) : [];
+      rules = data.rules ? Object.keys(data.rules).map(id => ({ id, ...data.rules[id] })) : [];
+      completedCount = data.completedCount || 0;
+
+      if(document.getElementById('page-dashboard').classList.contains('active')) renderDashboard();
+      if(document.getElementById('page-manage').classList.contains('active')) renderManage();
+    }, (error) => {
+      document.getElementById('sync-badge-text').textContent = 'เชื่อมต่อไม่สำเร็จ';
+      document.getElementById('sync-dot').classList.add('off');
+      console.error('Firebase sync error:', error);
+    });
+  }
+
+  function cryptoId(){
+    return 'g_' + Math.random().toString(36).slice(2, 10);
+  }
+  function soonISO(daysFromNow){
+    const d = new Date();
+    d.setDate(d.getDate() + daysFromNow);
+    return d.toISOString().slice(0,10);
+  }
+  function nextMonthISO(){
+    const d = new Date();
+    d.setMonth(d.getMonth() + 6);
+    return d.toISOString().slice(0,10);
+  }
+
+  function showPage(name){
+    document.getElementById('page-dashboard').classList.toggle('active', name === 'dashboard');
+    document.getElementById('page-manage').classList.toggle('active', name === 'manage');
+    document.getElementById('nav-dash').classList.toggle('active', name === 'dashboard');
+    document.getElementById('nav-manage').classList.toggle('active', name === 'manage');
+    showSubPage(name, 'goal');
+    if(name === 'dashboard') renderDashboard();
+    if(name === 'manage') renderManage();
+  }
+
+  function showSubPage(page, name){
+    document.getElementById(`${page}-sub-goal`).classList.toggle('active', name === 'goal');
+    document.getElementById(`${page}-sub-rule`).classList.toggle('active', name === 'rule');
+    document.getElementById(`${page}-sub-goal-btn`).classList.toggle('active', name === 'goal');
+    document.getElementById(`${page}-sub-rule-btn`).classList.toggle('active', name === 'rule');
+  }
+
+  function formatDate(iso){
+    if(!iso) return 'no date';
+    const d = new Date(iso + 'T00:00:00');
+    return d.toLocaleDateString(undefined, { day:'numeric', month:'short', year:'numeric' });
+  }
+
+  function dateTag(iso){
+    if(!iso) return '';
+    const today = new Date(); today.setHours(0,0,0,0);
+    const target = new Date(iso + 'T00:00:00');
+    const diffDays = Math.round((target - today) / 86400000);
+    if(diffDays < 0) return `<span class="tag overdue">overdue by ${Math.abs(diffDays)}d</span>`;
+    if(diffDays === 0) return `<span class="tag today">due today</span>`;
+    return `<span class="tag">${diffDays}d left</span>`;
+  }
+
+  function renderDashboard(){
+    renderRulesDashboard();
+    const container = document.getElementById('trail-container');
+    const empty = document.getElementById('empty-dash');
+    const sorted = [...goals].sort((a,b) => (a.date || '9999').localeCompare(b.date || '9999'));
+
+    if(sorted.length === 0){
+      container.innerHTML = '';
+      empty.style.display = 'block';
+    } else {
+      empty.style.display = 'none';
+      container.innerHTML = sorted.map(g => `
+        <div class="goal-card" id="card-${g.id}">
+          <div class="goal-row">
+            <div class="checkbox" onclick="toggleDone('${g.id}')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#161c2c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <div class="goal-info">
+              <p class="goal-title">${escapeHtml(g.title)}</p>
+              <div class="goal-meta">
+                <span class="mono">${formatDate(g.date)}</span>
+                ${dateTag(g.date)}
+              </div>
+              ${g.notes ? `<div class="goal-meta" style="margin-top:6px;">${escapeHtml(g.notes)}</div>` : ''}
+              ${progressHtml(g)}
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+  }
+
+  function progressHtml(g){
+    if(!g.track) return '';
+    return `<div class="goal-progress" id="progress-${g.id}">${progressViewHtml(g)}</div>`;
+  }
+
+  function progressViewHtml(g){
+    const current = Number(g.current);
+    const target = Number(g.target);
+    if(Number.isNaN(current) || Number.isNaN(target)) return '';
+    const unit = g.unit ? ' ' + escapeHtml(g.unit) : '';
+    const isDown = g.direction === 'down';
+
+    let pct;
+    let complete;
+    if(isDown){
+      complete = current <= target;
+      pct = current > 0 ? (target / current) * 100 : 100;
+    } else {
+      complete = current >= target;
+      pct = target !== 0 ? (current / target) * 100 : 100;
+    }
+    pct = Math.max(0, Math.min(100, pct));
+    if(complete) pct = 100;
+
+    const nowLabel = `Now: ${current}${unit}`;
+    const targetLabel = isDown ? `Goal: ≤ ${target}${unit}` : `Goal: ${target}${unit}`;
+
+    return `
+      <div class="goal-progress-label">
+        <span class="status-now">${nowLabel} <span style="color:var(--muted); font-weight:400;">· ${targetLabel}</span></span>
+        <span style="display:flex; align-items:center; gap:8px;">
+          <span class="status-pct${complete ? ' complete' : ''}">${Math.round(pct)}%</span>
+          <span class="status-edit-btn" onclick="editStatus('${g.id}')" title="Update status">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z"></path></svg>
+          </span>
+        </span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill${complete ? ' complete' : ''}" style="width:${pct}%;"></div>
+      </div>
+    `;
+  }
+
+  function progressEditHtml(g){
+    const unit = g.unit ? ' ' + escapeHtml(g.unit) : '';
+    const targetLabel = g.direction === 'down' ? `Goal: ≤ ${g.target}${unit}` : `Goal: ${g.target}${unit}`;
+    return `
+      <div class="status-edit-row">
+        <span class="status-edit-target">${targetLabel}</span>
+        <input type="number" step="any" class="status-edit-input" id="status-input-${g.id}" value="${g.current}">
+        <div class="status-edit-actions">
+          <span class="status-edit-btn confirm" onclick="saveStatus('${g.id}')" title="Save">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          </span>
+          <span class="status-edit-btn" onclick="renderDashboard()" title="Cancel">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </span>
+        </div>
+      </div>
+    `;
+  }
+
+  function editStatus(id){
+    const g = goals.find(x => x.id === id);
+    if(!g || !g.track) return;
+    const container = document.getElementById('progress-' + id);
+    if(!container) return;
+    container.innerHTML = progressEditHtml(g);
+    const input = document.getElementById('status-input-' + id);
+    input.focus();
+    input.select();
+    input.addEventListener('keydown', (e) => {
+      if(e.key === 'Enter') saveStatus(id);
+      if(e.key === 'Escape') renderDashboard();
+    });
+  }
+
+  function saveStatus(id){
+    const input = document.getElementById('status-input-' + id);
+    if(!input) return;
+    const value = input.value;
+    if(value === '' || Number.isNaN(Number(value))) return;
+    dataRef.child('goals/' + id).update({ current: Number(value) });
+    const g = goals.find(x => x.id === id);
+    if(g) g.current = Number(value);
+    renderDashboard();
+  }
+
+  function toggleDone(id){
+    const card = document.getElementById('card-' + id);
+    const finish = () => {
+      dataRef.child('goals/' + id).remove();
+      dataRef.child('completedCount').transaction(v => (v || 0) + 1);
+    };
+    if(card){
+      card.classList.add('vanish');
+      setTimeout(finish, 260);
+    } else {
+      finish();
+    }
+  }
+
+  function renderManage(){
+    renderRulesManage();
+    const listEl = document.getElementById('manage-list');
+    const empty = document.getElementById('empty-manage');
+    if(goals.length === 0){
+      listEl.innerHTML = '';
+      empty.style.display = 'block';
+    } else {
+      empty.style.display = 'none';
+      listEl.innerHTML = goals.map(g => `
+        <div class="manage-item">
+          <div>
+            <div class="mi-title">${escapeHtml(g.title)}</div>
+            <div class="mi-date">${formatDate(g.date)}${g.track && g.current !== null && g.target !== null ? ` · ${g.current}${g.unit ? ' ' + escapeHtml(g.unit) : ''} / ${g.direction === 'down' ? '≤ ' : ''}${g.target}${g.unit ? ' ' + escapeHtml(g.unit) : ''}` : ''}</div>
+          </div>
+          <div class="manage-actions">
+            <div class="icon-btn" onclick="startEdit('${g.id}')" title="Edit">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z"></path></svg>
+            </div>
+            <div class="icon-btn danger" onclick="deleteGoal('${g.id}')" title="Delete">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path><path d="M10 11v6"></path><path d="M14 11v6"></path><path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"></path></svg>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+  }
+
+  function toggleProgressFields(){
+    const on = document.getElementById('input-track').checked;
+    document.getElementById('progress-fields').style.display = on ? 'block' : 'none';
+  }
+
+  function saveGoal(){
+    const title = document.getElementById('input-title').value.trim();
+    const date = document.getElementById('input-date').value;
+    const notes = document.getElementById('input-notes').value.trim();
+    const track = document.getElementById('input-track').checked;
+    const current = document.getElementById('input-current').value;
+    const target = document.getElementById('input-target').value;
+    const unit = document.getElementById('input-unit').value.trim();
+    const direction = document.getElementById('input-direction').value;
+
+    if(!title){
+      document.getElementById('input-title').focus();
+      document.getElementById('input-title').style.borderColor = 'var(--red)';
+      setTimeout(() => { document.getElementById('input-title').style.borderColor = ''; }, 1200);
+      return;
+    }
+
+    const progressData = track && current !== '' && target !== ''
+      ? { track: true, current: Number(current), target: Number(target), unit, direction }
+      : { track: false, current: null, target: null, unit: null, direction: null };
+
+    if(editingId){
+      dataRef.child('goals/' + editingId).update({ title, date, notes, ...progressData });
+    } else {
+      dataRef.child('goals/' + cryptoId()).set({ title, date, notes, done: false, ...progressData });
+    }
+    resetForm();
+  }
+
+  function startEdit(id){
+    const g = goals.find(x => x.id === id);
+    if(!g) return;
+    editingId = id;
+    document.getElementById('input-title').value = g.title;
+    document.getElementById('input-date').value = g.date || '';
+    document.getElementById('input-notes').value = g.notes || '';
+    document.getElementById('input-track').checked = !!g.track;
+    document.getElementById('input-current').value = (g.current ?? '');
+    document.getElementById('input-target').value = (g.target ?? '');
+    document.getElementById('input-unit').value = g.unit || '';
+    document.getElementById('input-direction').value = g.direction || 'up';
+    toggleProgressFields();
+    document.getElementById('form-heading').textContent = 'Edit goal';
+    document.getElementById('form-sub').textContent = 'Update the details below.';
+    document.getElementById('save-btn').textContent = 'Save changes';
+    document.getElementById('cancel-btn').style.display = 'inline-block';
+    document.getElementById('input-title').scrollIntoView({ behavior:'smooth', block:'center' });
+  }
+
+  function resetForm(){
+    editingId = null;
+    document.getElementById('input-title').value = '';
+    document.getElementById('input-date').value = '';
+    document.getElementById('input-notes').value = '';
+    document.getElementById('input-track').checked = false;
+    document.getElementById('input-current').value = '';
+    document.getElementById('input-target').value = '';
+    document.getElementById('input-unit').value = '';
+    document.getElementById('input-direction').value = 'up';
+    toggleProgressFields();
+    document.getElementById('form-heading').textContent = 'Add a goal';
+    document.getElementById('form-sub').textContent = 'Give it a name and a target date.';
+    document.getElementById('save-btn').textContent = 'Add goal';
+    document.getElementById('cancel-btn').style.display = 'none';
+  }
+
+  function deleteGoal(id){
+    dataRef.child('goals/' + id).remove();
+    if(editingId === id) resetForm();
+  }
+
+  function renderRulesDashboard(){
+    const list = document.getElementById('rules-list-dash');
+    const empty = document.getElementById('empty-rules-dash');
+    if(rules.length === 0){
+      list.innerHTML = '';
+      empty.style.display = 'block';
+    } else {
+      empty.style.display = 'none';
+      list.innerHTML = rules.map(r => `<li>${escapeHtml(r.text)}</li>`).join('');
+    }
+  }
+
+  function renderRulesManage(){
+    const list = document.getElementById('rules-list-manage');
+    const empty = document.getElementById('empty-rules-manage');
+    if(rules.length === 0){
+      list.innerHTML = '';
+      empty.style.display = 'block';
+    } else {
+      empty.style.display = 'none';
+      list.innerHTML = rules.map(r => `
+        <div class="rule-item">
+          <div class="ri-text">${escapeHtml(r.text)}</div>
+          <div class="manage-actions">
+            <div class="icon-btn" onclick="startEditRule('${r.id}')" title="Edit">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z"></path></svg>
+            </div>
+            <div class="icon-btn danger" onclick="deleteRule('${r.id}')" title="Delete">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path><path d="M10 11v6"></path><path d="M14 11v6"></path><path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"></path></svg>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+  }
+
+  function saveRule(){
+    const input = document.getElementById('input-rule');
+    const text = input.value.trim();
+    if(!text){
+      input.focus();
+      input.style.borderColor = 'var(--red)';
+      setTimeout(() => { input.style.borderColor = ''; }, 1200);
+      return;
+    }
+    if(editingRuleId){
+      dataRef.child('rules/' + editingRuleId).update({ text });
+      editingRuleId = null;
+      document.getElementById('rule-save-btn').textContent = 'Add rule';
+    } else {
+      dataRef.child('rules/' + cryptoId()).set({ text });
+    }
+    input.value = '';
+  }
+
+  function startEditRule(id){
+    const r = rules.find(x => x.id === id);
+    if(!r) return;
+    editingRuleId = id;
+    const input = document.getElementById('input-rule');
+    input.value = r.text;
+    input.focus();
+    document.getElementById('rule-save-btn').textContent = 'Save rule';
+  }
+
+  function deleteRule(id){
+    dataRef.child('rules/' + id).remove();
+    if(editingRuleId === id){
+      editingRuleId = null;
+      document.getElementById('input-rule').value = '';
+      document.getElementById('rule-save-btn').textContent = 'Add rule';
+    }
+  }
+
+  function escapeHtml(str){
+    const div = document.createElement('div');
+    div.textContent = str;
+    return div.innerHTML;
+  }
+
+  renderDashboard();
+  initSync();
+</script>
+
+</body>
+</html>
